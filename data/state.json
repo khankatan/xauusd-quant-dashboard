@@ -1,18 +1,18 @@
 {
-  "updated_utc": "2026-12-04 10:15:39 UTC",
+  "updated_utc": "2026-12-04 19:04:44 UTC",
   "data_source": "TwelveData Spot XAU/USD (1-Year Deep History) + COMEX GC=F OI & DXY (V23.3 FTMO-Scaled Dual-Brain)",
   "history_range": "2026-02-27 \u0e16\u0e36\u0e07 2026-12-04 (199 \u0e27\u0e31\u0e19\u0e17\u0e33\u0e01\u0e32\u0e23)",
-  "current_price": 3638.02,
+  "current_price": 3649.5,
   "equity": 130590.07,
   "lowest_equity": 98412.83,
-  "macro_z": -1.704,
-  "fast_z": -0.696,
-  "atr": 8.72,
-  "regime": "H1 BEAR | CHOP: 35.393 | OI+DXY+POC: STANDARD (0.35%) | US-WINTER (Close 03:00 TH)",
+  "macro_z": -1.437,
+  "fast_z": 0.307,
+  "atr": 7.46,
+  "regime": "H1 BEAR | CHOP: 43.729 | OI+DXY+POC: STANDARD (0.35%) | US-WINTER (Close 03:00 TH)",
   "signal": {
     "type": "WAIT",
     "agent": "SCANNING (V23.3 FTMO-SCALED DUAL-BRAIN)",
-    "risk_pct": 0.39,
+    "risk_pct": 0.65,
     "entry": null,
     "sl": null,
     "tp1": null,
@@ -17480,73 +17480,22 @@
       {
         "time": 1796414,
         "value": 130590.07
+      },
+      {
+        "time": 1796418,
+        "value": 130590.07
+      },
+      {
+        "time": 1796422,
+        "value": 130590.07
+      },
+      {
+        "time": 1796426,
+        "value": 130590.07
       }
     ]
   },
   "candles": [
-    {
-      "time": 1796119,
-      "open": 3628.09,
-      "high": 3636.23,
-      "low": 3627.26,
-      "close": 3631.37
-    },
-    {
-      "time": 1796120,
-      "open": 3631.56,
-      "high": 3634.45,
-      "low": 3628.93,
-      "close": 3630.46
-    },
-    {
-      "time": 1796121,
-      "open": 3628.11,
-      "high": 3628.11,
-      "low": 3619.94,
-      "close": 3620.01
-    },
-    {
-      "time": 1796122,
-      "open": 3620.1,
-      "high": 3622.51,
-      "low": 3604.29,
-      "close": 3613.6
-    },
-    {
-      "time": 1796123,
-      "open": 3612.26,
-      "high": 3613.96,
-      "low": 3609.87,
-      "close": 3610.75
-    },
-    {
-      "time": 1796124,
-      "open": 3611.37,
-      "high": 3613.37,
-      "low": 3603.71,
-      "close": 3612.38
-    },
-    {
-      "time": 1796125,
-      "open": 3612.22,
-      "high": 3614.12,
-      "low": 3609.59,
-      "close": 3610.42
-    },
-    {
-      "time": 1796126,
-      "open": 3611.0,
-      "high": 3626.08,
-      "low": 3606.32,
-      "close": 3621.6
-    },
-    {
-      "time": 1796127,
-      "open": 3622.48,
-      "high": 3625.91,
-      "low": 3595.44,
-      "close": 3596.56
-    },
     {
       "time": 1796128,
       "open": 3598.15,
@@ -19583,6 +19532,69 @@
       "high": 3642.4,
       "low": 3636.23,
       "close": 3638.02
+    },
+    {
+      "time": 1796419,
+      "open": 3644.37,
+      "high": 3646.84,
+      "low": 3640.87,
+      "close": 3642.73
+    },
+    {
+      "time": 1796420,
+      "open": 3642.7,
+      "high": 3646.25,
+      "low": 3642.7,
+      "close": 3646.07
+    },
+    {
+      "time": 1796421,
+      "open": 3645.82,
+      "high": 3650.43,
+      "low": 3644.43,
+      "close": 3648.9
+    },
+    {
+      "time": 1796422,
+      "open": 3648.99,
+      "high": 3654.16,
+      "low": 3648.78,
+      "close": 3652.88
+    },
+    {
+      "time": 1796423,
+      "open": 3652.56,
+      "high": 3658.07,
+      "low": 3652.56,
+      "close": 3657.48
+    },
+    {
+      "time": 1796424,
+      "open": 3657.03,
+      "high": 3658.24,
+      "low": 3654.02,
+      "close": 3655.56
+    },
+    {
+      "time": 1796425,
+      "open": 3655.52,
+      "high": 3658.45,
+      "low": 3651.77,
+      "close": 3652.14
+    },
+    {
+      "time": 1796426,
+      "open": 3652.33,
+      "high": 3652.33,
+      "low": 3643.92,
+      "close": 3645.91
+    },
+    {
+      "time": 1796427,
+      "open": 3650.49,
+      "high": 3652.62,
+      "low": 3648.17,
+      "close": 3649.5
     }
   ]
 }

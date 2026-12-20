@@ -1,14 +1,14 @@
 {
-  "updated_utc": "2026-12-20 07:59:32 UTC",
+  "updated_utc": "2026-12-20 14:05:13 UTC",
   "data_source": "TwelveData Spot XAU/USD (Live Real-Time Sync) + COMEX GC=F OI & DXY (V23.3 FTMO-Scaled Dual-Brain)",
-  "history_range": "2026-02-27 \u0e16\u0e36\u0e07 2026-12-18 (209 \u0e27\u0e31\u0e19\u0e17\u0e33\u0e01\u0e32\u0e23)",
-  "current_price": 3656.27,
+  "history_range": "2026-02-27 \u0e16\u0e36\u0e07 2026-12-21 (210 \u0e27\u0e31\u0e19\u0e17\u0e33\u0e01\u0e32\u0e23)",
+  "current_price": 3653.98,
   "equity": 128848.29,
   "lowest_equity": 98412.83,
-  "macro_z": -1.336,
-  "fast_z": -0.005,
-  "atr": 5.89,
-  "regime": "H1 BEAR | CHOP: 44.286 | OI+DXY+POC: STANDARD (0.35%) | US-WINTER (Close 03:00 TH)",
+  "macro_z": -1.449,
+  "fast_z": -0.143,
+  "atr": 4.79,
+  "regime": "H1 BEAR | CHOP: 40.021 | OI+DXY+POC: STANDARD (0.35%) | US-WINTER (Close 03:00 TH)",
   "signal": {
     "type": "WAIT",
     "agent": "SCANNING (V23.3 FTMO-SCALED DUAL-BRAIN)",
@@ -23,14 +23,14 @@
   "backtest": {
     "net_pnl": 28848.29,
     "net_pnl_pct": 28.85,
-    "avg_daily_pct": 0.138,
+    "avg_daily_pct": 0.137,
     "max_overall_dd_pct": 1.59,
     "max_overall_dd_cash": 1587.17,
     "max_daily_dd_pct": 0.8,
     "max_daily_dd_cash": 820.05,
     "worst_dd_date": "2026-04-10",
     "total_trades": 202,
-    "total_bdays": 209,
+    "total_bdays": 210,
     "win_rate": 62.87,
     "profit_factor": 1.85,
     "days_hit_target": 72,
@@ -18356,38 +18356,14 @@
       {
         "time": 1797636,
         "value": 128848.29
+      },
+      {
+        "time": 1797813,
+        "value": 128848.29
       }
     ]
   },
   "candles": [
-    {
-      "time": 1797338,
-      "open": 3671.56,
-      "high": 3677.96,
-      "low": 3669.99,
-      "close": 3670.81
-    },
-    {
-      "time": 1797339,
-      "open": 3671.04,
-      "high": 3679.85,
-      "low": 3671.04,
-      "close": 3673.58
-    },
-    {
-      "time": 1797340,
-      "open": 3673.96,
-      "high": 3686.36,
-      "low": 3672.1,
-      "close": 3684.19
-    },
-    {
-      "time": 1797341,
-      "open": 3684.41,
-      "high": 3693.44,
-      "low": 3682.7,
-      "close": 3685.94
-    },
     {
       "time": 1797342,
       "open": 3684.89,
@@ -20459,6 +20435,34 @@
       "high": 3660.21,
       "low": 3656.17,
       "close": 3656.27
+    },
+    {
+      "time": 1797811,
+      "open": 3653.98,
+      "high": 3654.15,
+      "low": 3653.93,
+      "close": 3654.06
+    },
+    {
+      "time": 1797812,
+      "open": 3653.98,
+      "high": 3654.15,
+      "low": 3653.93,
+      "close": 3654.06
+    },
+    {
+      "time": 1797813,
+      "open": 3653.98,
+      "high": 3654.14,
+      "low": 3653.93,
+      "close": 3653.96
+    },
+    {
+      "time": 1797814,
+      "open": 3653.98,
+      "high": 3654.15,
+      "low": 3653.93,
+      "close": 3653.98
     }
   ]
 }
